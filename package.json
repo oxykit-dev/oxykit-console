@@ -30,7 +30,7 @@
     "@vue/tsconfig": "^0.8.1",
     "happy-dom": "^18.0.1",
     "typescript": "^5.9.2",
-    "vite": "^6.4.1",
+    "vite": "^6.4.6",
     "vitest": "^3.2.7",
     "vue-tsc": "^3.0.4"
   }
