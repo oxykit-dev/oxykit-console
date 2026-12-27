@@ -16,7 +16,7 @@
     "@microsoft/signalr": "^10.0.0",
     "@vueup/vue-quill": "^1.2.0",
     "apexcharts": "^5.3.5",
-    "axios": "^1.11.0",
+    "axios": "^1.22.0",
     "jwt-decode": "^4.0.0",
     "pinia": "^3.0.3",
     "quill": "2.0.2",
